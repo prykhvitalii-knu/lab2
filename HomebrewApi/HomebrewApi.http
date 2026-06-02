@@ -1,0 +1,6 @@
+@HomebrewApi_HostAddress = http://localhost:5224
+
+GET {{HomebrewApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
