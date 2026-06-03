@@ -14,6 +14,8 @@ builder.Services.AddDbContext<BrewingContext>(options =>
 
 var app = builder.Build();
 
+app.UseDefaultFiles();
+app.UseStaticFiles();
 
 app.UseHttpsRedirection();
 app.UseAuthorization();

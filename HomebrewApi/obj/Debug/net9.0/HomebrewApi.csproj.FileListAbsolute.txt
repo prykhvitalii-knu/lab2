@@ -1,5 +1,6 @@
 /Users/vit/Desktop/lab2/HomebrewApi/bin/Debug/net9.0/appsettings.Development.json
 /Users/vit/Desktop/lab2/HomebrewApi/bin/Debug/net9.0/appsettings.json
+/Users/vit/Desktop/lab2/HomebrewApi/bin/Debug/net9.0/HomebrewApi.staticwebassets.runtime.json
 /Users/vit/Desktop/lab2/HomebrewApi/bin/Debug/net9.0/HomebrewApi.staticwebassets.endpoints.json
 /Users/vit/Desktop/lab2/HomebrewApi/bin/Debug/net9.0/HomebrewApi
 /Users/vit/Desktop/lab2/HomebrewApi/bin/Debug/net9.0/HomebrewApi.deps.json
@@ -27,6 +28,8 @@
 /Users/vit/Desktop/lab2/HomebrewApi/obj/Debug/net9.0/rjsmrazor.dswa.cache.json
 /Users/vit/Desktop/lab2/HomebrewApi/obj/Debug/net9.0/rjsmcshtml.dswa.cache.json
 /Users/vit/Desktop/lab2/HomebrewApi/obj/Debug/net9.0/scopedcss/bundle/HomebrewApi.styles.css
+/Users/vit/Desktop/lab2/HomebrewApi/obj/Debug/net9.0/compressed/6g98nfk2h4-h6ozyo7gvn.gz
+/Users/vit/Desktop/lab2/HomebrewApi/obj/Debug/net9.0/compressed/p3puftfezf-ik54ng9krp.gz
 /Users/vit/Desktop/lab2/HomebrewApi/obj/Debug/net9.0/staticwebassets.build.json
 /Users/vit/Desktop/lab2/HomebrewApi/obj/Debug/net9.0/staticwebassets.build.json.cache
 /Users/vit/Desktop/lab2/HomebrewApi/obj/Debug/net9.0/staticwebassets.development.json

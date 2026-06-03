@@ -40,7 +40,6 @@ namespace HomebrewApi.Controllers
         [HttpPost]
         public async Task<ActionResult<BeerStyle>> PostBeerStyle(BeerStyle beerStyle)
         {
-            // Унікальна логіка перевірки дублікатів для максимального балу
             var styleExists = await _context.BeerStyles
                 .AnyAsync(b => b.Name.ToLower() == beerStyle.Name.ToLower());
             

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homebrew Log - Стилі пива</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 20px; background-color: #f4f4f9; }
+        h1, h3 { color: #333; }
+        .form-container { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); margin-bottom: 20px; }
+        input[type="text"] { padding: 8px; margin-right: 10px; border: 1px solid #ccc; border-radius: 4px; width: 200px; }
+        input[type="submit"], button { padding: 8px 15px; background-color: #e67e22; color: white; border: none; border-radius: 4px; cursor: pointer; }
+        input[type="submit"]:hover, button:hover { background-color: #d35400; }
+        table { width: 100%; border-collapse: collapse; background: white; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        th, td { padding: 12px; text-align: left; border-bottom: 1px solid #ddd; }
+        th { background-color: #2c3e50; color: white; }
+        #editStyle { display: none; margin-top: 15px; padding-top: 15px; border-top: 1px solid #eee; }
+        .close-btn { cursor: pointer; color: red; margin-left: 10px; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h1>🍺 Довідник стилів пива (Homebrew Log)</h1>
+
+    <div class="form-container">
+        <h3>Додати новий стиль</h3>
+        <form action="javascript:void(0);" method="POST" onsubmit="addBeerStyle()">
+            <input type="text" id="add-name" placeholder="Назва (напр. IPA)" required>
+            <input type="text" id="add-description" placeholder="Опис">
+            <input type="submit" value="Додати">
+        </form>
+
+        <div id="editStyle">
+            <h3>Редагувати стиль</h3>
+            <form action="javascript:void(0);" onsubmit="updateBeerStyle()">
+                <input type="hidden" id="edit-id">
+                <input type="text" id="edit-name" required>
+                <input type="text" id="edit-description">
+                <input type="submit" value="Зберегти">
+                <a class="close-btn" onclick="closeInput()" aria-label="Close">&#10006;</a>
+            </form>
+        </div>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Назва стилю</th>
+                <th>Опис</th>
+                <th>Дії</th>
+            </tr>
+        </thead>
+        <tbody id="beerStyles"></tbody>
+    </table>
+
+    <script src="js/app.js"></script>
+    <script type="text/javascript">
+        getBeerStyles();
+    </script>
+</body>
+</html>

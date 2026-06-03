@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HomebrewApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+afb6d7808a4e2c3bdc0b6fada0f8e8754124dbf0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+864e9a4ceca81e3695ba52ca5bf84584f70a6644")]
 [assembly: System.Reflection.AssemblyProductAttribute("HomebrewApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HomebrewApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
